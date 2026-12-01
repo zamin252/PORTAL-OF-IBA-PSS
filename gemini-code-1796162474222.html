@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IBA PSS Complaint Portal — Public School Sukkur</title>
+  <link rel="icon" type="image/png" href="assets/ibapss-crest.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Boot Screen -->
+  <div id="boot-screen">
+    <div class="boot-logos">
+      <div class="boot-logo-card">
+        <img src="assets/ibapss-crest.png" alt="Public School Sukkur Crest">
+      </div>
+      <div class="boot-logo-card">
+        <img src="assets/sukkur-iba-logo.png" alt="Sukkur IBA University Logo">
+      </div>
+    </div>
+    <h2 style="font-size:1.4rem; letter-spacing:0.03em;">IBA PSS COMPLAINT PORTAL</h2>
+    <p style="font-size:0.85rem; color:#94A3B8; margin-top:4px;">Public School Sukkur • Sukkur IBA University</p>
+    <div class="boot-bar"><div class="boot-bar-fill"></div></div>
+  </div>
+
+  <!-- Role-Isolated Top Navigation -->
+  <header id="topbar" class="topbar"></header>
+
+  <!-- Main Dynamic Page Container -->
+  <main id="main-content" class="container"></main>
+
+  <!-- Case Detail & Executive Action Modal Root -->
+  <div id="modal-root"></div>
+
+  <!-- Toast Notification Stack -->
+  <div id="toast-container"></div>
+
+  <!-- Institutional Footer (Triple-click copyright area for hidden Admin Gateway) -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div style="display:flex; align-items:center; gap:12px; margin-bottom:14px;">
+          <img src="assets/ibapss-crest.png" alt="PSS Crest" style="width:48px; height:48px; background:white; padding:4px; border-radius:10px; object-fit:contain;">
+          <img src="assets/sukkur-iba-logo.png" alt="Sukkur IBA" style="width:48px; height:48px; background:white; padding:4px; border-radius:10px; object-fit:contain;">
+          <div>
+            <div style="font-family:'Outfit',sans-serif; font-weight:800; color:white; font-size:1.08rem;">IBA PSS COMPLAINT PORTAL</div>
+            <div style="font-size:0.76rem; color:#5EEAD4;">Service Above Self • Public School Sukkur</div>
+          </div>
+        </div>
+        <p style="font-size:0.86rem; color:#94A3B8; max-width:420px;">Official student support, safeguarding, and grievance resolution platform operated under the governance of Sukkur IBA University.</p>
+      </div>
+      <div>
+        <h4 style="color:white; margin-bottom:12px; font-size:0.95rem;">Quick Navigation</h4>
+        <div style="display:flex; flex-direction:column; gap:8px; font-size:0.86rem;">
+          <a href="javascript:void(0)" onclick="navigate('home')" style="color:#CBD5E1; text-decoration:none;">Home Page</a>
+          <a href="javascript:void(0)" onclick="navigate('about')" style="color:#CBD5E1; text-decoration:none;">About the Portal</a>
+          <a href="javascript:void(0)" onclick="navigate('track')" style="color:#CBD5E1; text-decoration:none;">Track Complaint ID</a>
+          <a href="javascript:void(0)" onclick="navigate('help')" style="color:#CBD5E1; text-decoration:none;">Help & Support</a>
+          <a href="javascript:void(0)" onclick="navigate('student-login')" style="color:#5EEAD4; text-decoration:none; font-weight:600;">Student Portal Login</a>
+        </div>
+      </div>
+      <div>
+        <h4 style="color:white; margin-bottom:12px; font-size:0.95rem;">School Leadership</h4>
+        <ul style="list-style:none; font-size:0.84rem; color:#94A3B8; display:flex; flex-direction:column; gap:8px;">
+          <li><strong style="color:white;">Principal:</strong> Dr. Ali Gohar Chang</li>
+          <li><strong style="color:white;">Vice Principal:</strong> Syeda</li>
+          <li><strong style="color:white;">Coordinator:</strong> Arab Abbasi</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span onclick="handleSecretFooterTrigger()" style="cursor:default; user-select:none;" title="IBA Public School Sukkur">&copy; 2026 IBA Public School Sukkur (IBA PSS). All Rights Reserved.</span>
+      <span>Powered by Sukkur IBA University Quality Assurance & Student Welfare</span>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
